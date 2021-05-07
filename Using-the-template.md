@@ -3,7 +3,7 @@
 ### Example Box Syntax
 ```tex
 \begin{examplebox}{}{}
-	\\% Example 1
+	\\ % Example Syntax
 	Simplify these expressions:\\
 	\textbf{a}\hspace{2mm} $x^2 \times x^5$		\hspace{7mm} \
 	\textbf{b}\hspace{2mm} $2r^2 \times 3r^3$ 	\hspace{7mm} \
