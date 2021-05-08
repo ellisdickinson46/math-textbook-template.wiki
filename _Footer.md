@@ -1,2 +1,2 @@
 Currently in development by: Ellis Dickinson <br>
-Licensed under the: Apache-2.0 License
+Licensed under: Apache-2.0 License
