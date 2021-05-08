@@ -1,5 +1,3 @@
-# Using the template
-
 ### Example Box Syntax
 ```tex
 \begin{examplebox}{}{}
