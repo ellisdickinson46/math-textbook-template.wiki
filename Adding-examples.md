@@ -1,0 +1,1 @@
+When adding examples there are numerous formats that the question may take. Those cases include the following examples:
