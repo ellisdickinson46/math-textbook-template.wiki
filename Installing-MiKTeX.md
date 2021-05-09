@@ -94,4 +94,4 @@ It is recommended that you start [MiKTeX Console](https://miktex.org/howto/mikte
 # Package Control
 Once MiKTeX is installed on your system, you can use the MiKTeX Console to manage packages and install updates. However, if your TeX project contains a missing dependency, you will either be prompted for installation or the dependency will be downloaded and installed on your system automatically.
 
-If you encounter file verification errors you will be required to change the mirror used for downloads. At the time of writing: `https://ctan.uib.no/` (Norway) appears to contain the most up to date files.
+If you encounter file verification errors you will be required to change the mirror used for downloads. At the time of writing: `https://ctan.uib.no/` (Norway) appears to contain the most up to date files. This can be done within the Settings -> General section of the MiKTeX Console application.
