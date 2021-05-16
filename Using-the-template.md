@@ -58,6 +58,7 @@ At the moment this template depends on the following packages to function:
 * tasks
 * anyfontsize
 * adjustbox
+* bookmarks
 
 ## Document Metadata
 
