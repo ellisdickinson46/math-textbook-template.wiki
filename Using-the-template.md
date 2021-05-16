@@ -20,10 +20,8 @@ All LaTeX documents generally follow the same structure no matter their end appe
 
 | Syntax              | Description                                                  |
 | ------------------- | ------------------------------------------------------------ |
-| `\subsection{}`&nbsp;&nbsp;     | This command will define a section. These are used in the template to define unit lessons/modules to divide the unit. In the curly braces, you should define the section title (without its numbering as this will be handled automatically). |
-| `\subsection*{}`    | Same as `\subsection{}` however no visible title is created. |
+| `\subsection{}`&nbsp;&nbsp;     | This command will define a subsection. These are used in the template to define unit lessons/modules to divide the unit. In the curly braces, you should define the section title (without its numbering as this will be handled automatically). |
 | `\exercise{}`       | This command will define a subsubsection (same as `\subsubsection`). In the template subsubsection are used to define exercises. |
-| `\exercise*{}`      | Same as `\exercise{}` however no visible title is created.   |
 
 
 
