@@ -3,7 +3,7 @@
 Instructions pulled from the following [here](https://miktex.org/howto/install-miktex).
 This section will guide you though installing/configuring the MiKTeX distribution for use with the template
 
-Navigate to the [MiKTeX Project Website](https://miktex.org/download) download page and download the basic installer. 
+Navigate to the [MiKTeX Project Website](https://miktex.org/download) download page and download the basic installer.
 
 
 
@@ -94,4 +94,4 @@ It is recommended that you start [MiKTeX Console](https://miktex.org/howto/mikte
 # Package Control
 Once MiKTeX is installed on your system, you can use the MiKTeX Console to manage packages and install updates. However, if your TeX project contains a missing dependency, you will either be prompted for installation or the dependency will be downloaded and installed on your system automatically.
 
-If you encounter file verification errors you will be required to change the mirror used for downloads. At the time of writing: `https://ctan.uib.no/` (Norway) appears to contain the most up to date files. This can be done within the Settings -> General section of the MiKTeX Console application.
+If you encounter file verification errors you will be required to change the mirror used for downloads. This can be done within the Settings -> General section of the MiKTeX Console application. Alternatively, the issue may resolve itself if you check back and attempt to update later though this is not recommended.
