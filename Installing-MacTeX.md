@@ -12,16 +12,13 @@ Once the download is completed (approx 4.4GB), open the .pkg.
    [[/images/mac-installer/mac-installer-introduction.png]]
 
 2. You will then be required to accept the EULA (End-User License Agreement) at the following screen.
-   ![](https://github.com/ellisdickinson46/math-textbook-template/blob/master/wiki/mac-installer/mac-installer-terms.png)
+   [[/images/mac-installer/mac-installer-terms.png]]
 
 3. It is at this point you will be asked if you wish to customise the components of MacTeX that are to be installed, this includes additional applications (BibDesk, TeX Live Utility, TeXShop, LaTeXiT). It is recommended to leave these applications enabled however, if you do not wish to use them click `Customise`. If you wish to continue with the default settings, simply click `Install`.
-
-   ![](https://github.com/ellisdickinson46/math-textbook-template/blob/master/wiki/mac-installer/mac-installer-sumary.png)
+   [[/images/mac-installer/mac-installer-summary.png]]
 
 4. The installer will now begin installing the selected components. This will take approximately 5 minutes.
-
-   ![](https://github.com/ellisdickinson46/math-textbook-template/blob/master/wiki/mac-installer/mac-installer-progress.png)
+   [[/images/mac-installer/mac-installer-progress.png]]
 
 5. When completed, simply press `Close`.
-
-   ![](https://github.com/ellisdickinson46/math-textbook-template/blob/master/wiki/mac-installer/mac-installer-finished.png)
+   [[/images/mac-installer/mac-installer-finished.png]]
