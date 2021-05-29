@@ -1,10 +1,9 @@
 # Installing MacTeX
 
-MacTeX installs just like any other macOS application.
-
+MacTeX installs just like any other macOS application; it can be downloaded [here](https://www.tug.org/mactex/mactex-download.html).<br />
 By default, all the requisite dependencies are contained within the installer; no additional packages are required to be installed.
 
-The application can be downloaded from [here](https://www.tug.org/mactex/mactex-download.html).
+
 
 Once the download is completed (approx 4.4GB), open the .pkg.
 
