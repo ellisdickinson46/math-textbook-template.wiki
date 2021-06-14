@@ -27,15 +27,14 @@ All LaTeX documents generally follow the same structure no matter their end appe
 
 ## Packages and Preamble
 
-The Preamble is a section of a LaTeX document that contains macros and additional formatting information that is used when constructing the content of the document. This code is always above the document content.
+The Preamble is a section of a LaTeX document that contains macros and additional formatting information that is used when constructing the content of the document. This code is always above the document content. In this template that code has been compartmentalised to prevent against accidental modifications.
 
-:information_source: **In future revisions of the code, the preamble will be compartmentalised away from the main document to prevent accidental modification.**
 
 
 
 ### Requisite Packages:
 
-At the moment this template depends on the following packages to function:
+At the moment this template depends on the following packages to function: (Some packages will have additional dependencies)
 
 * xcolor
 * geometry
