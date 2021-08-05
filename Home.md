@@ -1,3 +1,4 @@
+**This page is moving soon, come back later for an updated link to our documentation.**
 # Getting started
 
 To compile the source code to produce the final PDF, the XeLaTeX compiler should be used.
