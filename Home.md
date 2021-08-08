@@ -1,15 +1,6 @@
-**This page is moving soon, come back later for an updated link to our documentation.**
-# Getting started
+---
+**This documentation has moved to a new location**
 
-To compile the source code to produce the final PDF, the XeLaTeX compiler should be used.
+It's new home is: [https://bytefloater.gitbook.io/maths-textbook/](https://bytefloater.gitbook.io/maths-textbook/)
 
-## Recommended editors
-* [Texpad](https://www.texpad.com/), currently only available for users on macOS. - Paid
-* [Texmaker](https://www.xm1math.net/texmaker/) - Free, cross-platform.
-
-## Compiler Installation
-The standard compilers for Windows, macOS and Linux can be found at the [LaTeX Project](https://www.latex-project.org/get/)
-The relevant projects are:
-* MiKTeX (preferred), or proTeXt - Windows
-* MacTeX - macOS
-* TeX Live Distribution - Linux
+---
